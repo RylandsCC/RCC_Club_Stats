@@ -52,7 +52,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-11-29T12:51:10.494Z",
+  "lastUpdated": "2026-11-29T12:51:57.931Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
