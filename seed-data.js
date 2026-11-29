@@ -52,7 +52,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-11-26T12:07:15.953Z",
+  "lastUpdated": "2026-11-29T12:51:10.494Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
@@ -446,7 +446,7 @@ window.RCC_INITIAL_STATE = {
     },
     {
       "id": "plr-1794945206395-ggya3",
-      "name": "Saleigh Hossain",
+      "name": "Saliegh Hossain",
       "teamId": "team-6",
       "createdAt": "2026-11-17T19:53:26.395Z"
     },
@@ -455,12 +455,6 @@ window.RCC_INITIAL_STATE = {
       "name": "Abdul Karriem Parker",
       "teamId": "team-6",
       "createdAt": "2026-11-17T19:53:26.398Z"
-    },
-    {
-      "id": "plr-1794946379495-u3wgk",
-      "name": "Zaheed Ismail",
-      "teamId": "team-2",
-      "createdAt": "2026-11-17T20:12:59.495Z"
     },
     {
       "id": "plr-1794946379499-gjb39",
@@ -611,6 +605,54 @@ window.RCC_INITIAL_STATE = {
       "name": "Nurudien Khalfe",
       "teamId": "team-4",
       "createdAt": "2026-11-22T20:19:02.403Z"
+    },
+    {
+      "id": "plr-1795901494925-uwsmv",
+      "name": "Zaahid Ismail",
+      "teamId": "team-2",
+      "createdAt": "2026-11-28T21:31:34.925Z"
+    },
+    {
+      "id": "plr-1795951606599-z5muv",
+      "name": "Zuhair Ismail",
+      "teamId": "team-4",
+      "createdAt": "2026-11-29T11:26:46.599Z"
+    },
+    {
+      "id": "plr-1795951709836-x5rhj",
+      "name": "Shamsu Razack",
+      "teamId": "team-5",
+      "createdAt": "2026-11-29T11:28:29.836Z"
+    },
+    {
+      "id": "plr-1795951714514-71our",
+      "name": "Mash-hood Samsodien",
+      "teamId": "team-5",
+      "createdAt": "2026-11-29T11:28:34.514Z"
+    },
+    {
+      "id": "plr-1795951719904-a4mlx",
+      "name": "Saleem Jalgaonkar",
+      "teamId": "team-5",
+      "createdAt": "2026-11-29T11:28:39.904Z"
+    },
+    {
+      "id": "plr-1795951801542-0u3wk",
+      "name": "Rafiq October",
+      "teamId": "team-6",
+      "createdAt": "2026-11-29T11:30:01.542Z"
+    },
+    {
+      "id": "plr-1795951801545-4rtwa",
+      "name": "Abdul Karriem",
+      "teamId": "team-6",
+      "createdAt": "2026-11-29T11:30:01.545Z"
+    },
+    {
+      "id": "plr-1795951801552-c04gd",
+      "name": "Mohammed Bray",
+      "teamId": "team-6",
+      "createdAt": "2026-11-29T11:30:01.552Z"
     }
   ],
   "fixtures": [
@@ -2251,7 +2293,7 @@ window.RCC_INITIAL_STATE = {
           "notOut": false
         },
         {
-          "playerId": "plr-1794945088426-qqy19",
+          "playerId": "plr-1795951719904-a4mlx",
           "runs": 5,
           "fours": 0,
           "sixes": 0,
@@ -2306,7 +2348,7 @@ window.RCC_INITIAL_STATE = {
           "sixesConceded": 0
         },
         {
-          "playerId": "plr-1794945088426-qqy19",
+          "playerId": "plr-1795951719904-a4mlx",
           "overs": "4",
           "maidens": 0,
           "runs": 30,
@@ -2485,7 +2527,7 @@ window.RCC_INITIAL_STATE = {
       "result": "RCC won by 4 wkts",
       "batting": [
         {
-          "playerId": "plr-1794946379495-u3wgk",
+          "playerId": "plr-1795901494925-uwsmv",
           "runs": 23,
           "fours": 4,
           "sixes": 0,
@@ -2634,7 +2676,7 @@ window.RCC_INITIAL_STATE = {
           "notOut": false
         },
         {
-          "playerId": "plr-1794946379495-u3wgk",
+          "playerId": "plr-1795901494925-uwsmv",
           "runs": 0,
           "fours": 0,
           "sixes": 0,
@@ -2936,7 +2978,7 @@ window.RCC_INITIAL_STATE = {
       "result": "RCC won by 8 runs",
       "batting": [
         {
-          "playerId": "plr-1794946379495-u3wgk",
+          "playerId": "plr-1795901494925-uwsmv",
           "runs": 4,
           "fours": 0,
           "sixes": 0,
@@ -4034,7 +4076,36 @@ window.RCC_INITIAL_STATE = {
       "rylandsScore": "49/2",
       "oppScore": "48/7",
       "result": "RCC won by 8 wkts",
-      "batting": [],
+      "batting": [
+        {
+          "playerId": "plr-1795951709836-x5rhj",
+          "runs": 14,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1794945206380-03a4e",
+          "runs": 7,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945088430-a0fz0",
+          "runs": 0,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945088426-qqy19",
+          "runs": 11,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": true
+        }
+      ],
       "bowling": [
         {
           "playerId": "plr-1794945088428-fyzlm",
@@ -4069,7 +4140,7 @@ window.RCC_INITIAL_STATE = {
           "sixesConceded": 0
         },
         {
-          "playerId": "plr-1794945088426-qqy19",
+          "playerId": "plr-1795951719904-a4mlx",
           "overs": "3",
           "maidens": 1,
           "runs": 8,
@@ -4742,7 +4813,7 @@ window.RCC_INITIAL_STATE = {
           "notOut": false
         },
         {
-          "playerId": "plr-1794945088426-qqy19",
+          "playerId": "plr-1795951719904-a4mlx",
           "runs": 9,
           "fours": 0,
           "sixes": 1,
@@ -5792,7 +5863,7 @@ window.RCC_INITIAL_STATE = {
           "notOut": true
         },
         {
-          "playerId": "plr-1794945088426-qqy19",
+          "playerId": "plr-1795951719904-a4mlx",
           "runs": 3,
           "fours": 0,
           "sixes": 0,
@@ -5864,6 +5935,940 @@ window.RCC_INITIAL_STATE = {
         }
       ],
       "sourcePdfFile": "",
+      "_oppSixesHint": null,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": true
+    },
+    {
+      "id": "fix-1795901448519",
+      "teamId": "team-1",
+      "date": "2026-11-28",
+      "opposition": "NGCC",
+      "shortOpp": "NGCC",
+      "venue": "Rylands A",
+      "homeAway": "H",
+      "rylandsRuns": "191",
+      "rylandsWickets": "9",
+      "oppRuns": "190",
+      "oppWickets": "7",
+      "winner": "rylands",
+      "marginValue": "1",
+      "marginType": "wickets",
+      "rylandsScore": "191/9",
+      "oppScore": "190/7",
+      "result": "RCC won by 1 wkt",
+      "batting": [
+        {
+          "playerId": "plr-1793648803572-773as",
+          "runs": 3,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794855440177-x1gmx",
+          "runs": 53,
+          "fours": 2,
+          "sixes": 2,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-0zmc5",
+          "runs": 14,
+          "fours": 1,
+          "sixes": 1,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-of1uf",
+          "runs": 5,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-4fsyc",
+          "runs": 67,
+          "fours": 3,
+          "sixes": 0,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1793648778171-6wlgc",
+          "runs": 5,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-v8ecy",
+          "runs": 9,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794855440179-f1fjg",
+          "runs": 0,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944421683-0yjnf",
+          "runs": 5,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-jpgml",
+          "runs": 1,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-52g89",
+          "runs": 0,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": true
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1793648778171-0zmc5",
+          "overs": "3",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-52g89",
+          "overs": "10",
+          "maidens": 2,
+          "runs": 35,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794855440179-f1fjg",
+          "overs": "6",
+          "maidens": 0,
+          "runs": 43,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-4fsyc",
+          "overs": "8",
+          "maidens": 1,
+          "runs": 27,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-v8ecy",
+          "overs": "3",
+          "maidens": 0,
+          "runs": 9,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-jpgml",
+          "overs": "10",
+          "maidens": 1,
+          "runs": 27,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-of1uf",
+          "overs": "10",
+          "maidens": 0,
+          "runs": 32,
+          "wickets": 2,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [
+        {
+          "playerId": "plr-1793648778171-of1uf",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1793648778171-jpgml",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1793648803572-773as",
+          "catches": 1
+        }
+      ],
+      "sourcePdfFile": "NGCC vs Rylands CC - 28 Nov 2026 10_00.pdf",
+      "_oppSixesHint": 4,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": false
+    },
+    {
+      "id": "fix-1795901516170",
+      "teamId": "team-2",
+      "date": "2026-11-28",
+      "opposition": "Brackenfell CC 3rd",
+      "shortOpp": "BFCC",
+      "venue": "Edgemead B Oval",
+      "homeAway": "A",
+      "rylandsRuns": "171",
+      "rylandsWickets": "8",
+      "oppRuns": "147",
+      "oppWickets": "10",
+      "winner": "rylands",
+      "marginValue": "24",
+      "marginType": "runs",
+      "rylandsScore": "171/8",
+      "oppScore": "147/10",
+      "result": "RCC won by 24 runs",
+      "batting": [
+        {
+          "playerId": "plr-1793648778171-3lv3l",
+          "runs": 5,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795901494925-uwsmv",
+          "runs": 12,
+          "fours": 2,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793649426952-lm11v",
+          "runs": 6,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944421680-91ta8",
+          "runs": 4,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944421686-cd8ig",
+          "runs": 0,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795378742395-f724m",
+          "runs": 52,
+          "fours": 4,
+          "sixes": 0,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1795378491362-uzn7o",
+          "runs": 9,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-hqjtp",
+          "runs": 21,
+          "fours": 3,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944421687-hlg0q",
+          "runs": 6,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944421691-jro4z",
+          "runs": 32,
+          "fours": 5,
+          "sixes": 1,
+          "notOut": true
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1794944421687-hlg0q",
+          "overs": "10",
+          "maidens": 0,
+          "runs": 39,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944421691-jro4z",
+          "overs": "6",
+          "maidens": 1,
+          "runs": 19,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-hqjtp",
+          "overs": "7.4",
+          "maidens": 2,
+          "runs": 18,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944852421-sis24",
+          "overs": "4",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944421680-91ta8",
+          "overs": "8",
+          "maidens": 0,
+          "runs": 28,
+          "wickets": 2,
+          "sixesConceded": 1
+        },
+        {
+          "playerId": "plr-1795378742395-f724m",
+          "overs": "3",
+          "maidens": 0,
+          "runs": 17,
+          "wickets": 0,
+          "sixesConceded": 1
+        },
+        {
+          "playerId": "plr-1795378491362-uzn7o",
+          "overs": "4",
+          "maidens": 1,
+          "runs": 10,
+          "wickets": 1,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [
+        {
+          "playerId": "plr-1793649426952-lm11v",
+          "catches": 3
+        },
+        {
+          "playerId": "plr-1795378742395-f724m",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1793648778171-hqjtp",
+          "catches": 1
+        }
+      ],
+      "sourcePdfFile": "Rylands CC vs Brackenfell CC.pdf",
+      "_oppSixesHint": null,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": true
+    },
+    {
+      "id": "fix-1795951395137",
+      "teamId": "team-3",
+      "date": "2026-11-28",
+      "opposition": "HHCC",
+      "shortOpp": "HHCC",
+      "venue": "Gustrow",
+      "homeAway": "A",
+      "rylandsRuns": "171",
+      "rylandsWickets": "1",
+      "oppRuns": "169",
+      "oppWickets": "9",
+      "winner": "rylands",
+      "marginValue": "9",
+      "marginType": "wickets",
+      "rylandsScore": "171/1",
+      "oppScore": "169/9",
+      "result": "RCC won by 9 wkts",
+      "batting": [
+        {
+          "playerId": "plr-1793648778171-6yy1y",
+          "runs": 109,
+          "fours": 17,
+          "sixes": 1,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1794167814442-jbx69",
+          "runs": 21,
+          "fours": 2,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944852410-dr2nh",
+          "runs": 13,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": true
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1795378582921-qlz01",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 34,
+          "wickets": 4,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1795378742403-55k3d",
+          "overs": "5",
+          "maidens": 2,
+          "runs": 10,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794167814443-yrgh8",
+          "overs": "6",
+          "maidens": 2,
+          "runs": 31,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944421684-o875z",
+          "overs": "7",
+          "maidens": 1,
+          "runs": 34,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944852412-g29ya",
+          "overs": "5",
+          "maidens": 0,
+          "runs": 31,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794167814444-jkh7g",
+          "overs": "5",
+          "maidens": 1,
+          "runs": 21,
+          "wickets": 0,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [
+        {
+          "playerId": "plr-1794944421684-o875z",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1795378582921-qlz01",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1795378742403-55k3d",
+          "catches": 1
+        }
+      ],
+      "sourcePdfFile": "Rylands 3rds vs HHCC.pdf",
+      "_oppSixesHint": null,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": true
+    },
+    {
+      "id": "fix-1795951606602",
+      "teamId": "team-4",
+      "date": "2026-11-28",
+      "opposition": "Claremont",
+      "shortOpp": "CCC",
+      "venue": "Constantia",
+      "homeAway": "A",
+      "rylandsRuns": "44",
+      "rylandsWickets": "10",
+      "oppRuns": "323",
+      "oppWickets": "5",
+      "winner": "opposition",
+      "marginValue": "279",
+      "marginType": "runs",
+      "rylandsScore": "44/10",
+      "oppScore": "323/5",
+      "result": "CCC won by 279 runs",
+      "batting": [
+        {
+          "playerId": "plr-1794167814441-3g9ft",
+          "runs": 4,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944982713-jioia",
+          "runs": 0,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944852416-9h6ef",
+          "runs": 6,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794167814443-reycw",
+          "runs": 7,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795114720202-g7bde",
+          "runs": 1,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945088426-qqy19",
+          "runs": 6,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1794944982717-d67ox",
+          "runs": 5,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795951606599-z5muv",
+          "runs": 2,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945088428-fyzlm",
+          "runs": 4,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795117031074-uezgl",
+          "runs": 0,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794167814444-1o772",
+          "runs": 1,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1794945088428-fyzlm",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 66,
+          "wickets": 1,
+          "sixesConceded": 1
+        },
+        {
+          "playerId": "plr-1795117031074-uezgl",
+          "overs": "4",
+          "maidens": 1,
+          "runs": 22,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944982717-d67ox",
+          "overs": "4",
+          "maidens": 0,
+          "runs": 48,
+          "wickets": 3,
+          "sixesConceded": 1
+        },
+        {
+          "playerId": "plr-1795951606599-z5muv",
+          "overs": "1",
+          "maidens": 0,
+          "runs": 20,
+          "wickets": 0,
+          "sixesConceded": 1
+        },
+        {
+          "playerId": "plr-1794167814444-1o772",
+          "overs": "6",
+          "maidens": 0,
+          "runs": 62,
+          "wickets": 0,
+          "sixesConceded": 4
+        },
+        {
+          "playerId": "plr-1794167814441-3g9ft",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 56,
+          "wickets": 0,
+          "sixesConceded": 4
+        },
+        {
+          "playerId": "plr-1795114720202-g7bde",
+          "overs": "6",
+          "maidens": 0,
+          "runs": 45,
+          "wickets": 1,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [
+        {
+          "playerId": "plr-1794944982717-d67ox",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1794944982713-jioia",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1794945088428-fyzlm",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1794167814441-3g9ft",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1794945088426-qqy19",
+          "catches": 1
+        }
+      ],
+      "sourcePdfFile": "Rylands 4ths vs Claremont CC.pdf",
+      "_oppSixesHint": null,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": true
+    },
+    {
+      "id": "fix-1795951719949",
+      "teamId": "team-5",
+      "date": "2026-11-28",
+      "opposition": "Gugulethu",
+      "shortOpp": "GCC",
+      "venue": "Rylands",
+      "homeAway": "H",
+      "rylandsRuns": "214",
+      "rylandsWickets": "7",
+      "oppRuns": "184",
+      "oppWickets": "7",
+      "winner": "rylands",
+      "marginValue": "30",
+      "marginType": "runs",
+      "rylandsScore": "214/7",
+      "oppScore": "184/7",
+      "result": "RCC won by 30 runs",
+      "batting": [
+        {
+          "playerId": "plr-1794945088413-rosud",
+          "runs": 4,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795951709836-x5rhj",
+          "runs": 30,
+          "fours": 2,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945088417-tsr47",
+          "runs": 25,
+          "fours": 5,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945088422-lfcpb",
+          "runs": 51,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1794945206380-03a4e",
+          "runs": 10,
+          "fours": 1,
+          "sixes": 1,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795951714514-71our",
+          "runs": 6,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944852425-r8qse",
+          "runs": 50,
+          "fours": 2,
+          "sixes": 4,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945206387-vnnww",
+          "runs": 0,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945206385-v17ej",
+          "runs": 9,
+          "fours": 0,
+          "sixes": 1,
+          "notOut": true
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1794945206385-v17ej",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 35,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794945206392-hpbaz",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 29,
+          "wickets": 0,
+          "sixesConceded": 1
+        },
+        {
+          "playerId": "plr-1794945206387-vnnww",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 30,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944852425-r8qse",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1795951719904-a4mlx",
+          "overs": "3",
+          "maidens": 0,
+          "runs": 26,
+          "wickets": 0,
+          "sixesConceded": 1
+        },
+        {
+          "playerId": "plr-1794945088417-tsr47",
+          "overs": "2",
+          "maidens": 0,
+          "runs": 18,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794945206380-03a4e",
+          "overs": "2",
+          "maidens": 0,
+          "runs": 15,
+          "wickets": 1,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [
+        {
+          "playerId": "plr-1794945206380-03a4e",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1795951714514-71our",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1794945088422-lfcpb",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1794945206385-v17ej",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1795951719904-a4mlx",
+          "catches": 1
+        }
+      ],
+      "sourcePdfFile": "Rylands 5ths vs Gugulethu CC.pdf",
+      "_oppSixesHint": null,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": true
+    },
+    {
+      "id": "fix-1795951801555",
+      "teamId": "team-6",
+      "date": "2026-11-28",
+      "opposition": "Hanover Park",
+      "shortOpp": "HPCC",
+      "venue": "Downberg Rd B Field",
+      "homeAway": "A",
+      "rylandsRuns": "114",
+      "rylandsWickets": "6",
+      "oppRuns": "111",
+      "oppWickets": "10",
+      "winner": "rylands",
+      "marginValue": "4",
+      "marginType": "wickets",
+      "rylandsScore": "114/6",
+      "oppScore": "111/10",
+      "result": "RCC won by 4 wkts",
+      "batting": [
+        {
+          "playerId": "plr-1795031865213-mk51x",
+          "runs": 5,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795031031800-lxv29",
+          "runs": 4,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795951801542-0u3wk",
+          "runs": 5,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945206377-xzjrq",
+          "runs": 36,
+          "fours": 5,
+          "sixes": 0,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1794945206383-tthhp",
+          "runs": 13,
+          "fours": 2,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945088430-a0fz0",
+          "runs": 7,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795951801545-4rtwa",
+          "runs": 4,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795951801552-c04gd",
+          "runs": 8,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": true
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1794945088433-n5id6",
+          "overs": "5",
+          "maidens": 1,
+          "runs": 34,
+          "wickets": 1,
+          "sixesConceded": 1
+        },
+        {
+          "playerId": "plr-1795951801552-c04gd",
+          "overs": "7",
+          "maidens": 2,
+          "runs": 10,
+          "wickets": 3,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1795118525728-kl53g",
+          "overs": "7",
+          "maidens": 2,
+          "runs": 22,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1795117031081-6dllu",
+          "overs": "4",
+          "maidens": 0,
+          "runs": 28,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794945088430-a0fz0",
+          "overs": "3",
+          "maidens": 0,
+          "runs": 17,
+          "wickets": 2,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [
+        {
+          "playerId": "plr-1795951801542-0u3wk",
+          "catches": 2
+        },
+        {
+          "playerId": "plr-1795118525728-kl53g",
+          "catches": 2
+        }
+      ],
+      "sourcePdfFile": "Rylands 6th vs Hanover Park CC.pdf",
       "_oppSixesHint": null,
       "_catchesChecked": true,
       "_bowlSixesConfirmed": true
