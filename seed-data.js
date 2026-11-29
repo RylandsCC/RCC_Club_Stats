@@ -52,7 +52,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-11-29T12:51:57.931Z",
+  "lastUpdated": "2026-11-29T19:26:48.143Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
@@ -6869,6 +6869,145 @@ window.RCC_INITIAL_STATE = {
         }
       ],
       "sourcePdfFile": "Rylands 6th vs Hanover Park CC.pdf",
+      "_oppSixesHint": null,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": true
+    },
+    {
+      "id": "fix-1795980338239",
+      "teamId": "team-3",
+      "date": "2026-11-29",
+      "opposition": "Milnerton Cricket Club 4th Team",
+      "shortOpp": "MCC",
+      "venue": "Milnerton CC A",
+      "homeAway": "A",
+      "rylandsRuns": "188",
+      "rylandsWickets": "4",
+      "oppRuns": "187",
+      "oppWickets": "6",
+      "winner": "rylands",
+      "marginValue": "6",
+      "marginType": "wickets",
+      "rylandsScore": "188/4",
+      "oppScore": "187/6",
+      "result": "RCC won by 6 wkts",
+      "batting": [
+        {
+          "playerId": "plr-1793648778171-3lv3l",
+          "runs": 7,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944421680-91ta8",
+          "runs": 41,
+          "fours": 2,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944421686-cd8ig",
+          "runs": 38,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944852418-wwpz7",
+          "runs": 55,
+          "fours": 3,
+          "sixes": 3,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944852412-g29ya",
+          "runs": 14,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1794945088424-74168",
+          "runs": 12,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": true
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1794944421684-o875z",
+          "overs": "6",
+          "maidens": 0,
+          "runs": 41,
+          "wickets": 0,
+          "sixesConceded": 1
+        },
+        {
+          "playerId": "plr-1794944852425-r8qse",
+          "overs": "6",
+          "maidens": 0,
+          "runs": 36,
+          "wickets": 1,
+          "sixesConceded": 1
+        },
+        {
+          "playerId": "plr-1794944982723-iey3j",
+          "overs": "7",
+          "maidens": 1,
+          "runs": 22,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1795114175509-b9jkg",
+          "overs": "2",
+          "maidens": 0,
+          "runs": 18,
+          "wickets": 0,
+          "sixesConceded": 1
+        },
+        {
+          "playerId": "plr-1794944852412-g29ya",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 21,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944982715-bnmt2",
+          "overs": "3",
+          "maidens": 0,
+          "runs": 24,
+          "wickets": 1,
+          "sixesConceded": 1
+        },
+        {
+          "playerId": "plr-1794944421680-91ta8",
+          "overs": "4",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 2,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [
+        {
+          "playerId": "plr-1794944852412-g29ya",
+          "catches": 2
+        },
+        {
+          "playerId": "plr-1794945088424-74168",
+          "catches": 2
+        },
+        {
+          "playerId": "plr-1794944421686-cd8ig",
+          "catches": 1
+        }
+      ],
+      "sourcePdfFile": "Stumps_Match_Report Milnerton CC 4ths vs RCC 3rds.pdf",
       "_oppSixesHint": null,
       "_catchesChecked": true,
       "_bowlSixesConfirmed": true
