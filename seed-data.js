@@ -52,7 +52,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-11-29T19:26:48.143Z",
+  "lastUpdated": "2026-11-30T11:29:31.805Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
@@ -2237,17 +2237,17 @@ window.RCC_INITIAL_STATE = {
       "date": "2026-11-15",
       "opposition": "Milnerton CC",
       "shortOpp": "MCC",
-      "venue": "Milnerton B",
+      "venue": "Edgemead B",
       "homeAway": "A",
       "rylandsRuns": "181",
       "rylandsWickets": "7",
       "oppRuns": "220",
-      "oppWickets": "4",
+      "oppWickets": "5",
       "winner": "opposition",
       "marginValue": "39",
       "marginType": "runs",
       "rylandsScore": "181/7",
-      "oppScore": "220/4",
+      "oppScore": "220/5",
       "result": "MCC won by 39 runs",
       "batting": [
         {
@@ -2266,8 +2266,8 @@ window.RCC_INITIAL_STATE = {
         },
         {
           "playerId": "plr-1794945088419-oaof6",
-          "runs": 80,
-          "fours": 8,
+          "runs": 72,
+          "fours": 7,
           "sixes": 1,
           "notOut": false
         },
@@ -2287,8 +2287,8 @@ window.RCC_INITIAL_STATE = {
         },
         {
           "playerId": "plr-1794945088426-qqy19",
-          "runs": 26,
-          "fours": 2,
+          "runs": 32,
+          "fours": 3,
           "sixes": 0,
           "notOut": false
         },
