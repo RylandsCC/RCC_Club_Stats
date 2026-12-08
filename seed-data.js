@@ -52,7 +52,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-12-08T17:33:18.952Z",
+  "lastUpdated": "2026-12-08T17:39:04.034Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
@@ -7451,6 +7451,159 @@ window.RCC_INITIAL_STATE = {
       ],
       "sourcePdfFile": "Rylands CC 2nds vs Strandfontein CC - 05 Dec 2026 .pdf",
       "_oppSixesHint": 1,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": true
+    },
+    {
+      "id": "fix-1796751541843",
+      "teamId": "team-4",
+      "date": "2026-12-05",
+      "opposition": "Victoria 5th Team",
+      "shortOpp": "VCC",
+      "venue": "Chukker Road",
+      "homeAway": "A",
+      "rylandsRuns": "131",
+      "rylandsWickets": "10",
+      "oppRuns": "160",
+      "oppWickets": "10",
+      "winner": "opposition",
+      "marginValue": "29",
+      "marginType": "runs",
+      "rylandsScore": "131/10",
+      "oppScore": "160/10",
+      "result": "VCC won by 29 runs",
+      "batting": [
+        {
+          "playerId": "plr-1794167814441-3g9ft",
+          "runs": 1,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944982713-jioia",
+          "runs": 7,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794167814442-jbx69",
+          "runs": 39,
+          "fours": 6,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945088424-74168",
+          "runs": 23,
+          "fours": 4,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794167814443-reycw",
+          "runs": 21,
+          "fours": 2,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794167814443-1i88g",
+          "runs": 10,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944852423-ai4n2",
+          "runs": 9,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1794944982721-szpr7",
+          "runs": 1,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944982715-bnmt2",
+          "runs": 0,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795378742403-55k3d",
+          "runs": 0,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794167814444-jkh7g",
+          "runs": 4,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1794944982721-szpr7",
+          "overs": "7",
+          "maidens": 1,
+          "runs": 22,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944852423-ai4n2",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 40,
+          "wickets": 4,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1795378742403-55k3d",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 3,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794167814444-jkh7g",
+          "overs": "7",
+          "maidens": 1,
+          "runs": 35,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944982715-bnmt2",
+          "overs": "5.5",
+          "maidens": 0,
+          "runs": 18,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794167814443-1i88g",
+          "overs": "1",
+          "maidens": 0,
+          "runs": 4,
+          "wickets": 0,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [],
+      "sourcePdfFile": "Stumps_Match_Report _1_.pdf",
+      "_oppSixesHint": null,
       "_catchesChecked": true,
       "_bowlSixesConfirmed": true
     }
