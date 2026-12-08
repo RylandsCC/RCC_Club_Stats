@@ -52,7 +52,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-12-08T17:39:04.034Z",
+  "lastUpdated": "2026-12-08T17:40:30.313Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
@@ -7603,6 +7603,176 @@ window.RCC_INITIAL_STATE = {
       ],
       "fielding": [],
       "sourcePdfFile": "Stumps_Match_Report _1_.pdf",
+      "_oppSixesHint": null,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": true
+    },
+    {
+      "id": "fix-1796751627637",
+      "teamId": "team-5",
+      "date": "2026-12-05",
+      "opposition": "Mitchells Plain CC",
+      "shortOpp": "MPCC",
+      "venue": "MPCC",
+      "homeAway": "A",
+      "rylandsRuns": "139",
+      "rylandsWickets": "10",
+      "oppRuns": "149",
+      "oppWickets": "9",
+      "winner": "opposition",
+      "marginValue": "10",
+      "marginType": "runs",
+      "rylandsScore": "139/10",
+      "oppScore": "149/9",
+      "result": "MPCC won by 10 runs",
+      "batting": [
+        {
+          "playerId": "plr-1794945088413-rosud",
+          "runs": 3,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795951709836-x5rhj",
+          "runs": 17,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945088422-lfcpb",
+          "runs": 5,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945088426-qqy19",
+          "runs": 4,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795026503196-39lmn",
+          "runs": 4,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795951714514-71our",
+          "runs": 26,
+          "fours": 3,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794167814443-0qbxe",
+          "runs": 23,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944852425-r8qse",
+          "runs": 20,
+          "fours": 2,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795114720207-1miw0",
+          "runs": 2,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795114848051-xre0i",
+          "runs": 11,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945206387-vnnww",
+          "runs": 2,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": true
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1795114720207-1miw0",
+          "overs": "7",
+          "maidens": 1,
+          "runs": 25,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1795114848051-xre0i",
+          "overs": "7",
+          "maidens": 2,
+          "runs": 16,
+          "wickets": 3,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794167814443-0qbxe",
+          "overs": "7",
+          "maidens": 2,
+          "runs": 27,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944852425-r8qse",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 31,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1795026503196-39lmn",
+          "overs": "4",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794945206387-vnnww",
+          "overs": "3",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 1,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [
+        {
+          "playerId": "plr-1794945088413-rosud",
+          "catches": 2
+        },
+        {
+          "playerId": "plr-1795114848051-xre0i",
+          "catches": 2
+        },
+        {
+          "playerId": "plr-1794945206387-vnnww",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1794945088422-lfcpb",
+          "catches": 1
+        }
+      ],
+      "sourcePdfFile": "Rylands CC 5th vs Mitchells Plain CC.pdf",
       "_oppSixesHint": null,
       "_catchesChecked": true,
       "_bowlSixesConfirmed": true
