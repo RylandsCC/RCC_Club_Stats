@@ -52,7 +52,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-12-08T17:21:30.709Z",
+  "lastUpdated": "2026-12-08T17:33:18.952Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
@@ -93,12 +93,6 @@ window.RCC_INITIAL_STATE = {
     {
       "id": "plr-1793648778171-v8ecy",
       "name": "Muaath Salie",
-      "teamId": "team-1",
-      "createdAt": "2026-11-02T19:46:18.171Z"
-    },
-    {
-      "id": "plr-1793648778171-6yy1y",
-      "name": "Suheil Gordhan",
       "teamId": "team-1",
       "createdAt": "2026-11-02T19:46:18.171Z"
     },
@@ -653,6 +647,12 @@ window.RCC_INITIAL_STATE = {
       "name": "Mohammed Bray",
       "teamId": "team-6",
       "createdAt": "2026-11-29T11:30:01.552Z"
+    },
+    {
+      "id": "plr-1796751189971-u2v3a",
+      "name": "Abdullah Adams",
+      "teamId": "team-2",
+      "createdAt": "2026-12-08T17:33:09.971Z"
     }
   ],
   "fixtures": [
@@ -725,7 +725,7 @@ window.RCC_INITIAL_STATE = {
           "sixes": 2
         },
         {
-          "playerId": "plr-1793648778171-6yy1y",
+          "playerId": "plr-1795378491357-4n2ah",
           "runs": 11,
           "notOut": false,
           "fours": 0,
@@ -1519,7 +1519,7 @@ window.RCC_INITIAL_STATE = {
           "notOut": false
         },
         {
-          "playerId": "plr-1793648778171-6yy1y",
+          "playerId": "plr-1795378491357-4n2ah",
           "runs": 5,
           "fours": 0,
           "sixes": 0,
@@ -2828,7 +2828,7 @@ window.RCC_INITIAL_STATE = {
       "result": "PCC won by 97 runs",
       "batting": [
         {
-          "playerId": "plr-1793648778171-6yy1y",
+          "playerId": "plr-1795378491357-4n2ah",
           "runs": 7,
           "fours": 1,
           "sixes": 0,
@@ -3006,7 +3006,7 @@ window.RCC_INITIAL_STATE = {
           "notOut": false
         },
         {
-          "playerId": "plr-1793648778171-6yy1y",
+          "playerId": "plr-1795378491357-4n2ah",
           "runs": 10,
           "fours": 0,
           "sixes": 0,
@@ -3332,7 +3332,7 @@ window.RCC_INITIAL_STATE = {
           "notOut": false
         },
         {
-          "playerId": "plr-1793648778171-6yy1y",
+          "playerId": "plr-1795378491357-4n2ah",
           "runs": 6,
           "fours": 1,
           "sixes": 0,
@@ -6300,7 +6300,7 @@ window.RCC_INITIAL_STATE = {
       "result": "RCC won by 9 wkts",
       "batting": [
         {
-          "playerId": "plr-1793648778171-6yy1y",
+          "playerId": "plr-1795378491357-4n2ah",
           "runs": 109,
           "fours": 17,
           "sixes": 1,
@@ -7123,6 +7123,334 @@ window.RCC_INITIAL_STATE = {
       ],
       "sourcePdfFile": "Kuils River CC vs Rylands CC - 5 Dec 2026 10_00.pdf",
       "_oppSixesHint": null,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": true
+    },
+    {
+      "id": "fix-1796750688003",
+      "teamId": "team-3",
+      "date": "2026-12-05",
+      "opposition": "Durbanville CC",
+      "shortOpp": "DCC",
+      "venue": "Hazel B",
+      "homeAway": "H",
+      "rylandsRuns": "196",
+      "rylandsWickets": "7",
+      "oppRuns": "120",
+      "oppWickets": "10",
+      "winner": "rylands",
+      "marginValue": "76",
+      "marginType": "runs",
+      "rylandsScore": "196/7",
+      "oppScore": "120/10",
+      "result": "RCC won by 76 runs",
+      "batting": [
+        {
+          "playerId": "plr-1795378491357-4n2ah",
+          "runs": 17,
+          "fours": 2,
+          "sixes": 1,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944852414-wr75k",
+          "runs": 6,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944421686-cd8ig",
+          "runs": 27,
+          "fours": 2,
+          "sixes": 1,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944852412-g29ya",
+          "runs": 40,
+          "fours": 4,
+          "sixes": 1,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944852416-9h6ef",
+          "runs": 0,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944852418-wwpz7",
+          "runs": 9,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794946379499-gjb39",
+          "runs": 31,
+          "fours": 2,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944421684-o875z",
+          "runs": 26,
+          "fours": 2,
+          "sixes": 0,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1794944421687-hlg0q",
+          "runs": 9,
+          "fours": 0,
+          "sixes": 1,
+          "notOut": false
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1795378582921-qlz01",
+          "overs": "5",
+          "maidens": 0,
+          "runs": 22,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944421684-o875z",
+          "overs": "6",
+          "maidens": 0,
+          "runs": 37,
+          "wickets": 0,
+          "sixesConceded": 3
+        },
+        {
+          "playerId": "plr-1794944852421-sis24",
+          "overs": "4",
+          "maidens": 0,
+          "runs": 9,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944852414-wr75k",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 36,
+          "wickets": 3,
+          "sixesConceded": 3
+        },
+        {
+          "playerId": "plr-1794944852412-g29ya",
+          "overs": "6",
+          "maidens": 1,
+          "runs": 9,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944421687-hlg0q",
+          "overs": "1.2",
+          "maidens": 0,
+          "runs": 1,
+          "wickets": 2,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [
+        {
+          "playerId": "plr-1794946379499-gjb39",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1794944421687-hlg0q",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1794944852418-wwpz7",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1795378491357-4n2ah",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1794944852412-g29ya",
+          "catches": 1
+        }
+      ],
+      "sourcePdfFile": "Rylands 3rds vs Durbanville.pdf",
+      "_oppSixesHint": null,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": true
+    },
+    {
+      "id": "fix-1796751195833",
+      "teamId": "team-2",
+      "date": "2026-12-05",
+      "opposition": "Strandfontein CC",
+      "shortOpp": "SFCC",
+      "venue": "SCG Oval",
+      "homeAway": "A",
+      "rylandsRuns": "318",
+      "rylandsWickets": "7",
+      "oppRuns": "163",
+      "oppWickets": "10",
+      "winner": "rylands",
+      "marginValue": "155",
+      "marginType": "runs",
+      "rylandsScore": "318/7",
+      "oppScore": "163/10",
+      "result": "RCC won by 155 runs",
+      "batting": [
+        {
+          "playerId": "plr-1794944852410-dr2nh",
+          "runs": 1,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-3lv3l",
+          "runs": 24,
+          "fours": 5,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944421683-0yjnf",
+          "runs": 13,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944421680-91ta8",
+          "runs": 30,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793649426952-lm11v",
+          "runs": 72,
+          "fours": 3,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795378742395-f724m",
+          "runs": 0,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1796751189971-u2v3a",
+          "runs": 97,
+          "fours": 7,
+          "sixes": 4,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795378491362-uzn7o",
+          "runs": 21,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794944421691-jro4z",
+          "runs": 11,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1795378491362-uzn7o",
+          "overs": "9.3",
+          "maidens": 3,
+          "runs": 23,
+          "wickets": 4,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944421689-vz7y0",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 34,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944421691-jro4z",
+          "overs": "5",
+          "maidens": 0,
+          "runs": 30,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1796751189971-u2v3a",
+          "overs": "2",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-hqjtp",
+          "overs": "3",
+          "maidens": 0,
+          "runs": 12,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944421680-91ta8",
+          "overs": "6",
+          "maidens": 0,
+          "runs": 18,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794944421683-0yjnf",
+          "overs": "3",
+          "maidens": 0,
+          "runs": 22,
+          "wickets": 0,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [
+        {
+          "playerId": "plr-1794944852410-dr2nh",
+          "catches": 2
+        },
+        {
+          "playerId": "plr-1796751189971-u2v3a",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1793649426952-lm11v",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1794944421689-vz7y0",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1793648778171-hqjtp",
+          "catches": 1
+        }
+      ],
+      "sourcePdfFile": "Rylands CC 2nds vs Strandfontein CC - 05 Dec 2026 .pdf",
+      "_oppSixesHint": 1,
       "_catchesChecked": true,
       "_bowlSixesConfirmed": true
     }
