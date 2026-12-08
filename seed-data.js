@@ -52,7 +52,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-11-30T11:29:31.805Z",
+  "lastUpdated": "2026-12-08T17:21:30.709Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
@@ -7008,6 +7008,120 @@ window.RCC_INITIAL_STATE = {
         }
       ],
       "sourcePdfFile": "Stumps_Match_Report Milnerton CC 4ths vs RCC 3rds.pdf",
+      "_oppSixesHint": null,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": true
+    },
+    {
+      "id": "fix-1796750476550",
+      "teamId": "team-1",
+      "date": "2026-12-05",
+      "opposition": "Kuils River CC",
+      "shortOpp": "KRCC",
+      "venue": "Rylands CC",
+      "homeAway": "H",
+      "rylandsRuns": "116",
+      "rylandsWickets": "1",
+      "oppRuns": "114",
+      "oppWickets": "10",
+      "winner": "rylands",
+      "marginValue": "9",
+      "marginType": "wickets",
+      "rylandsScore": "116/1",
+      "oppScore": "114/10",
+      "result": "RCC won by 9 wkts",
+      "batting": [
+        {
+          "playerId": "plr-1793648803572-773as",
+          "runs": 28,
+          "fours": 4,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794855440177-x1gmx",
+          "runs": 51,
+          "fours": 4,
+          "sixes": 0,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1793648778170-qnkz0",
+          "runs": 29,
+          "fours": 3,
+          "sixes": 0,
+          "notOut": true
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1793648778171-0zmc5",
+          "overs": "8",
+          "maidens": 0,
+          "runs": 28,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-52g89",
+          "overs": "6",
+          "maidens": 0,
+          "runs": 18,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-4fsyc",
+          "overs": "8",
+          "maidens": 2,
+          "runs": 13,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794855440179-f1fjg",
+          "overs": "10",
+          "maidens": 0,
+          "runs": 27,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-jpgml",
+          "overs": "7.1",
+          "maidens": 3,
+          "runs": 7,
+          "wickets": 4,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-v8ecy",
+          "overs": "4",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 0,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [
+        {
+          "playerId": "plr-1793648778170-qnkz0",
+          "catches": 2
+        },
+        {
+          "playerId": "plr-1793648778171-of1uf",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1793648778171-4fsyc",
+          "catches": 2
+        },
+        {
+          "playerId": "plr-1793648803572-773as",
+          "catches": 1
+        }
+      ],
+      "sourcePdfFile": "Kuils River CC vs Rylands CC - 5 Dec 2026 10_00.pdf",
       "_oppSixesHint": null,
       "_catchesChecked": true,
       "_bowlSixesConfirmed": true
