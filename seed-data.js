@@ -52,7 +52,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-12-08T17:40:30.313Z",
+  "lastUpdated": "2026-12-08T17:44:06.538Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
@@ -653,6 +653,18 @@ window.RCC_INITIAL_STATE = {
       "name": "Abdullah Adams",
       "teamId": "team-2",
       "createdAt": "2026-12-08T17:33:09.971Z"
+    },
+    {
+      "id": "plr-1796751838337-k5dos",
+      "name": "Abdullah Palekar",
+      "teamId": "team-6",
+      "createdAt": "2026-12-08T17:43:58.337Z"
+    },
+    {
+      "id": "plr-1796751843235-ozlbl",
+      "name": "Mahmood Dalvi",
+      "teamId": "team-6",
+      "createdAt": "2026-12-08T17:44:03.235Z"
     }
   ],
   "fixtures": [
@@ -7776,6 +7788,175 @@ window.RCC_INITIAL_STATE = {
       "_oppSixesHint": null,
       "_catchesChecked": true,
       "_bowlSixesConfirmed": true
+    },
+    {
+      "id": "fix-1796751844261",
+      "teamId": "team-6",
+      "date": "2026-12-06",
+      "opposition": "Milnerton CC",
+      "shortOpp": "MCC",
+      "venue": "Milnerton A",
+      "homeAway": "A",
+      "rylandsRuns": "123",
+      "rylandsWickets": "9",
+      "oppRuns": "221",
+      "oppWickets": "2",
+      "winner": "opposition",
+      "marginValue": "98",
+      "marginType": "runs",
+      "rylandsScore": "123/9",
+      "oppScore": "221/2",
+      "result": "MCC won by 98 runs",
+      "batting": [
+        {
+          "playerId": "plr-1794945206390-igqer",
+          "runs": 5,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1796751838337-k5dos",
+          "runs": 50,
+          "fours": 4,
+          "sixes": 0,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1795031031800-lxv29",
+          "runs": 3,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945206380-03a4e",
+          "runs": 6,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945206377-xzjrq",
+          "runs": 2,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945206383-tthhp",
+          "runs": 1,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1796751843235-ozlbl",
+          "runs": 3,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945088428-fyzlm",
+          "runs": 12,
+          "fours": 0,
+          "sixes": 1,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945206395-ggya3",
+          "runs": 2,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1795117031081-6dllu",
+          "runs": 4,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945206392-hpbaz",
+          "runs": 5,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": true
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1794945206392-hpbaz",
+          "overs": "6",
+          "maidens": 0,
+          "runs": 28,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1796751838337-k5dos",
+          "overs": "4",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794945088428-fyzlm",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 29,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794945206383-tthhp",
+          "overs": "7",
+          "maidens": 1,
+          "runs": 45,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794945206395-ggya3",
+          "overs": "4",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1795117031081-6dllu",
+          "overs": "2",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794945206377-xzjrq",
+          "overs": "3",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794945206380-03a4e",
+          "overs": "2",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 0,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [],
+      "sourcePdfFile": "Milnerton CC vs Rylands CC 6ths - 06 Dec 2026 .pdf",
+      "_oppSixesHint": null,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": false
     }
   ]
 };
