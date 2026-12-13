@@ -52,7 +52,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-12-08T17:44:06.538Z",
+  "lastUpdated": "2026-12-13T10:35:05.658Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
@@ -7954,6 +7954,102 @@ window.RCC_INITIAL_STATE = {
       ],
       "fielding": [],
       "sourcePdfFile": "Milnerton CC vs Rylands CC 6ths - 06 Dec 2026 .pdf",
+      "_oppSixesHint": null,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": false
+    },
+    {
+      "id": "fix-1797158093152",
+      "teamId": "team-1",
+      "date": "2026-12-12",
+      "opposition": "Strandfontein CC",
+      "shortOpp": "SFCC",
+      "venue": "Strandfontein A",
+      "homeAway": "A",
+      "rylandsRuns": "58",
+      "rylandsWickets": "2",
+      "oppRuns": "57",
+      "oppWickets": "10",
+      "winner": "rylands",
+      "marginValue": "8",
+      "marginType": "wickets",
+      "rylandsScore": "58/2",
+      "oppScore": "57/10",
+      "result": "RCC won by 8 wkts",
+      "batting": [
+        {
+          "playerId": "plr-1793648803572-773as",
+          "runs": 25,
+          "fours": 2,
+          "sixes": 2,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1796751189971-u2v3a",
+          "runs": 6,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778170-qnkz0",
+          "runs": 20,
+          "fours": 4,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-6wlgc",
+          "runs": 0,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": true
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1793648778171-52g89",
+          "overs": "4",
+          "maidens": 1,
+          "runs": 8,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794855440179-f1fjg",
+          "overs": "7",
+          "maidens": 1,
+          "runs": 13,
+          "wickets": 4,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-jpgml",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-v8ecy",
+          "overs": "5",
+          "maidens": 1,
+          "runs": 7,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-0zmc5",
+          "overs": "1.4",
+          "maidens": 0,
+          "runs": 7,
+          "wickets": 1,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [],
+      "sourcePdfFile": "Strandfontein CC vs Rylands CC - 12 Dec 2026 10_00.pdf",
       "_oppSixesHint": null,
       "_catchesChecked": true,
       "_bowlSixesConfirmed": false
