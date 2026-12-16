@@ -52,7 +52,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-12-16T20:52:07.890Z",
+  "lastUpdated": "2026-12-16T20:55:44.843Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
@@ -8793,6 +8793,175 @@ window.RCC_INITIAL_STATE = {
       "_oppSixesHint": 0,
       "_catchesChecked": true,
       "_bowlSixesConfirmed": true
+    },
+    {
+      "id": "fix-1797454520929",
+      "teamId": "team-1",
+      "date": "2026-12-16",
+      "opposition": "Tygerberg CC",
+      "shortOpp": "TCC",
+      "venue": "Rylands A",
+      "homeAway": "H",
+      "rylandsRuns": "181",
+      "rylandsWickets": "9",
+      "oppRuns": "127",
+      "oppWickets": "10",
+      "winner": "rylands",
+      "marginValue": "54",
+      "marginType": "runs",
+      "rylandsScore": "181/9",
+      "oppScore": "127/10",
+      "result": "RCC won by 54 runs",
+      "batting": [
+        {
+          "playerId": "plr-1793648803572-773as",
+          "runs": 13,
+          "fours": 2,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794855440177-x1gmx",
+          "runs": 21,
+          "fours": 2,
+          "sixes": 1,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778170-qnkz0",
+          "runs": 36,
+          "fours": 3,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-of1uf",
+          "runs": 29,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-4fsyc",
+          "runs": 29,
+          "fours": 1,
+          "sixes": 1,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-6wlgc",
+          "runs": 4,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-v8ecy",
+          "runs": 11,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-0zmc5",
+          "runs": 26,
+          "fours": 0,
+          "sixes": 1,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794855440179-f1fjg",
+          "runs": 1,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1793648778171-jpgml",
+          "runs": 5,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1793648778171-52g89",
+          "runs": 1,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": true
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1794855440179-f1fjg",
+          "overs": "10",
+          "maidens": 2,
+          "runs": 24,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-52g89",
+          "overs": "8",
+          "maidens": 4,
+          "runs": 14,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-0zmc5",
+          "overs": "1",
+          "maidens": 0,
+          "runs": 10,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-of1uf",
+          "overs": "5",
+          "maidens": 1,
+          "runs": 13,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-jpgml",
+          "overs": "10",
+          "maidens": 0,
+          "runs": 19,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794855440177-x1gmx",
+          "overs": "4",
+          "maidens": 0,
+          "runs": 13,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-v8ecy",
+          "overs": "4.3",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 3,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1793648778171-4fsyc",
+          "overs": "2",
+          "maidens": 0,
+          "runs": 10,
+          "wickets": 0,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [],
+      "sourcePdfFile": "Rylands CC vs Tygerberg CC - 16 Dec 2026 10_00.pdf",
+      "_oppSixesHint": 1,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": false
     }
   ]
 };
