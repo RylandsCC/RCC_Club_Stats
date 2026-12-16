@@ -52,7 +52,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-12-16T20:57:38.714Z",
+  "lastUpdated": "2026-12-16T21:01:59.366Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
@@ -725,6 +725,18 @@ window.RCC_INITIAL_STATE = {
       "name": "Razeen .",
       "teamId": "team-6",
       "createdAt": "2026-12-16T20:51:58.174Z"
+    },
+    {
+      "id": "plr-1797454767437-rqfyz",
+      "name": "Hasan",
+      "teamId": "team-2",
+      "createdAt": "2026-12-16T20:59:27.437Z"
+    },
+    {
+      "id": "plr-1797454770065-2k1va",
+      "name": "Ishan",
+      "teamId": "team-2",
+      "createdAt": "2026-12-16T20:59:30.065Z"
     }
   ],
   "fixtures": [
@@ -7431,14 +7443,14 @@ window.RCC_INITIAL_STATE = {
           "runs": 21,
           "fours": 1,
           "sixes": 0,
-          "notOut": false
+          "notOut": true
         },
         {
           "playerId": "plr-1794944421691-jro4z",
           "runs": 11,
           "fours": 1,
           "sixes": 0,
-          "notOut": false
+          "notOut": true
         }
       ],
       "bowling": [
@@ -8962,6 +8974,101 @@ window.RCC_INITIAL_STATE = {
       "_oppSixesHint": 1,
       "_catchesChecked": true,
       "_bowlSixesConfirmed": false
+    },
+    {
+      "id": "fix-1797454777963",
+      "teamId": "team-2",
+      "date": "2026-12-16",
+      "opposition": "Bergvliet",
+      "shortOpp": "BCC",
+      "venue": "Hazel B",
+      "homeAway": "A",
+      "rylandsRuns": "129",
+      "rylandsWickets": "0",
+      "oppRuns": "128",
+      "oppWickets": "10",
+      "winner": "rylands",
+      "marginValue": "10",
+      "marginType": "wickets",
+      "rylandsScore": "129/0",
+      "oppScore": "128/10",
+      "result": "RCC won by 10 wkts",
+      "batting": [
+        {
+          "playerId": "plr-1793648778171-3lv3l",
+          "runs": 49,
+          "fours": 5,
+          "sixes": 0,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1796751189971-u2v3a",
+          "runs": 65,
+          "fours": 6,
+          "sixes": 3,
+          "notOut": true
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1794944852421-sis24",
+          "overs": "2",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1797454767437-rqfyz",
+          "overs": "5",
+          "maidens": 0,
+          "runs": 20,
+          "wickets": 0,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1795378491362-uzn7o",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 33,
+          "wickets": 5,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1796751189971-u2v3a",
+          "overs": "6",
+          "maidens": 0,
+          "runs": 23,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1797454770065-2k1va",
+          "overs": "5.3",
+          "maidens": 0,
+          "runs": 17,
+          "wickets": 2,
+          "sixesConceded": 1
+        },
+        {
+          "playerId": "plr-1795378582917-3peyj",
+          "overs": "3",
+          "maidens": 0,
+          "runs": 16,
+          "wickets": 0,
+          "sixesConceded": 1
+        }
+      ],
+      "fielding": [
+        {
+          "playerId": "plr-1797454767437-rqfyz",
+          "catches": 1
+        }
+      ],
+      "sourcePdfFile": "Stumps_Match_Report 2nd 161226.pdf",
+      "_oppSixesHint": null,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": true
     }
   ]
 };
