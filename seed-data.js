@@ -52,7 +52,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-12-17T21:19:31.206Z",
+  "lastUpdated": "2026-12-17T21:30:13.083Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
@@ -3822,8 +3822,16 @@ window.RCC_INITIAL_STATE = {
           "sixesConceded": 0
         }
       ],
-      "fielding": [],
-      "_catchesChecked": true
+      "fielding": [
+        {
+          "playerId": "plr-1794167814443-1i88g",
+          "catches": 2
+        }
+      ],
+      "_catchesChecked": true,
+      "sourcePdfFile": "",
+      "_oppSixesHint": null,
+      "_bowlSixesConfirmed": true
     },
     {
       "id": "fix-1795031031804",
@@ -4119,8 +4127,16 @@ window.RCC_INITIAL_STATE = {
           "sixesConceded": 0
         }
       ],
-      "fielding": [],
-      "_catchesChecked": true
+      "fielding": [
+        {
+          "playerId": "plr-1794167814443-1i88g",
+          "catches": 1
+        }
+      ],
+      "_catchesChecked": true,
+      "sourcePdfFile": "",
+      "_oppSixesHint": null,
+      "_bowlSixesConfirmed": true
     },
     {
       "id": "fix-1795113563705",
@@ -8519,10 +8535,6 @@ window.RCC_INITIAL_STATE = {
           "catches": 2
         },
         {
-          "playerId": "plr-1794167814443-1i88g",
-          "catches": 2
-        },
-        {
           "playerId": "plr-1794167814444-jkh7g",
           "catches": 1
         },
@@ -8536,6 +8548,10 @@ window.RCC_INITIAL_STATE = {
         },
         {
           "playerId": "plr-1794944982715-bnmt2",
+          "catches": 1
+        },
+        {
+          "playerId": "plr-1794167814443-1i88g",
           "catches": 1
         }
       ],
