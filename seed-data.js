@@ -52,7 +52,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-12-16T21:01:59.366Z",
+  "lastUpdated": "2026-12-17T20:30:55.800Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
@@ -737,6 +737,12 @@ window.RCC_INITIAL_STATE = {
       "name": "Ishan",
       "teamId": "team-2",
       "createdAt": "2026-12-16T20:59:30.065Z"
+    },
+    {
+      "id": "plr-1797539414671-n1sg9",
+      "name": "Amire Mohamed",
+      "teamId": "team-5",
+      "createdAt": "2026-12-17T20:30:14.671Z"
     }
   ],
   "fixtures": [
@@ -9069,6 +9075,109 @@ window.RCC_INITIAL_STATE = {
       "_oppSixesHint": null,
       "_catchesChecked": true,
       "_bowlSixesConfirmed": true
+    },
+    {
+      "id": "fix-1797539437060",
+      "teamId": "team-5",
+      "date": "2026-12-16",
+      "opposition": "NGCC 4th",
+      "shortOpp": "NCC",
+      "venue": "NGCC B",
+      "homeAway": "A",
+      "rylandsRuns": "87",
+      "rylandsWickets": "3",
+      "oppRuns": "86",
+      "oppWickets": "10",
+      "winner": "rylands",
+      "marginValue": "7",
+      "marginType": "wickets",
+      "rylandsScore": "87/3",
+      "oppScore": "86/10",
+      "result": "RCC won by 7 wkts",
+      "batting": [
+        {
+          "playerId": "plr-1797539414671-n1sg9",
+          "runs": 38,
+          "fours": 4,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945206380-03a4e",
+          "runs": 20,
+          "fours": 3,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1796751838337-k5dos",
+          "runs": 9,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": false
+        },
+        {
+          "playerId": "plr-1794945206377-xzjrq",
+          "runs": 4,
+          "fours": 0,
+          "sixes": 0,
+          "notOut": true
+        },
+        {
+          "playerId": "plr-1794945088417-tsr47",
+          "runs": 8,
+          "fours": 1,
+          "sixes": 0,
+          "notOut": true
+        }
+      ],
+      "bowling": [
+        {
+          "playerId": "plr-1795114720207-1miw0",
+          "overs": "7",
+          "maidens": 2,
+          "runs": 25,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1795114848051-xre0i",
+          "overs": "6",
+          "maidens": 1,
+          "runs": 14,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1795117031074-uezgl",
+          "overs": "7",
+          "maidens": 1,
+          "runs": 22,
+          "wickets": 1,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794945088430-a0fz0",
+          "overs": "7",
+          "maidens": 0,
+          "runs": 25,
+          "wickets": 2,
+          "sixesConceded": 0
+        },
+        {
+          "playerId": "plr-1794945206387-vnnww",
+          "overs": "1.3",
+          "maidens": 1,
+          "runs": 0,
+          "wickets": 4,
+          "sixesConceded": 0
+        }
+      ],
+      "fielding": [],
+      "sourcePdfFile": "NGCC 4th vs Rylands CC 5th - 16 Dec 2026 13_30.pdf",
+      "_oppSixesHint": 1,
+      "_catchesChecked": true,
+      "_bowlSixesConfirmed": false
     }
   ]
 };
