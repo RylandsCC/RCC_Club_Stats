@@ -554,6 +554,31 @@ body {
   font-size: 0.94rem;
 }
 
+.duck-leaders-list {
+  display: block;
+  font-size: 0.82rem;
+  line-height: 1.32;
+  font-weight: 700;
+  color: var(--rcc-black);
+}
+
+.duck-leader-name {
+  color: var(--rcc-black);
+  white-space: nowrap;
+}
+
+.duck-leader-sep {
+  color: var(--rcc-text-muted);
+  font-weight: 500;
+}
+
+.duck-leader-more {
+  font-size: 0.76rem;
+  color: var(--rcc-text-secondary);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 .kpi-card-sixes-conceded::before {
   background: linear-gradient(90deg, #e11d48, var(--rcc-blue-bright));
 }
@@ -2339,7 +2364,7 @@ body {
           <div class="kpi-duck-inner">
             <div class="kpi-duck-content">
               <div class="kpi-label">Most Ducks (Out for 0)</div>
-              <div class="kpi-value" style="font-size:1.12rem;">Nabeel Desai <span style="font-size:0.78rem;color:var(--rcc-text-secondary);font-weight:600;" title="Nabeel Desai, Riyaaz Parker, Nurudien Khalfe, Raafieq Isaacs, Ridhwaan Walele">(+4 tied)</span></div>
+              <div class="kpi-value" style="font-size:1.12rem;"><span class="duck-leaders-list"><a class="player-link duck-leader-name" onclick="RCCApp.openPlayerProfile('plr-1794167814444-jkh7g')">Nabeel Desai</a><span class="duck-leader-sep">, </span><a class="player-link duck-leader-name" onclick="RCCApp.openPlayerProfile('plr-1794944982715-bnmt2')">Riyaaz Parker</a><span class="duck-leader-sep">, </span><a class="player-link duck-leader-name" onclick="RCCApp.openPlayerProfile('plr-1795378742403-55k3d')">Nurudien Khalfe</a><span class="duck-leader-sep">, </span><a class="player-link duck-leader-name" onclick="RCCApp.openPlayerProfile('plr-1793648778171-0zmc5')">Raafieq Isaacs</a><span class="duck-leader-sep">, </span><a class="player-link duck-leader-name" onclick="RCCApp.openPlayerProfile('plr-1794167814441-3g9ft')">Ridhwaan Walele</a></span></div>
               <div class="kpi-meta">
                 <span class="kpi-highlight-duck">3 ducks</span> &bull; 45 club total
               </div>
@@ -19164,7 +19189,7 @@ window.RCC_CONFIG = {
 };
 
 window.RCC_INITIAL_STATE = {
-  "lastUpdated": "2026-12-17T20:30:55.800Z",
+  "lastUpdated": "2026-12-17T21:19:31.206Z",
   "players": [
     {
       "id": "plr-1793648778170-qnkz0",
@@ -30193,66 +30218,8 @@ ${embeddedAppJs.replace(/<\/script>/gi, "<\\/script>")}
 </html>`;
   }
 
-  async function trySilentWriteReadOnlyHTML(requestPermIfNeeded = false) {
-    try {
-      // 1. Try local server ONLY if running over http/https
-      if (typeof location !== "undefined" && /^https?:/i.test(location.protocol)) {
-        try {
-          const htmlDoc = await buildReadOnlyClubHTMLDoc();
-          const res = await fetch("/api/save-readonly", {
-            method: "POST",
-            headers: { "Content-Type": "text/html;charset=utf-8" },
-            body: htmlDoc
-          });
-          if (res && res.ok) {
-            return true;
-          }
-        } catch (e) {}
-      }
-
-      // 2. Try persisted Directory Handle (writes Rylands_CC_Live_Stats_ReadOnly.html directly into the OneDrive folder when opened via index.html!)
-      if (!oneDriveDirHandle) {
-        oneDriveDirHandle = await loadPersistedFileHandle("onedrive_dir");
-      }
-      if (oneDriveDirHandle) {
-        let perm = "granted";
-        if (typeof oneDriveDirHandle.queryPermission === "function") {
-          perm = await oneDriveDirHandle.queryPermission({ mode: "readwrite" });
-          if (perm !== "granted" && requestPermIfNeeded && typeof oneDriveDirHandle.requestPermission === "function") {
-            perm = await oneDriveDirHandle.requestPermission({ mode: "readwrite" });
-          }
-        }
-        if (perm === "granted") {
-          const htmlDoc = await buildReadOnlyClubHTMLDoc();
-          const roFileHandle = await oneDriveDirHandle.getFileHandle("Rylands_CC_Live_Stats_ReadOnly.html", { create: true });
-          const writable = await roFileHandle.createWritable();
-          await writable.write(htmlDoc);
-          await writable.close();
-          return true;
-        }
-      }
-
-      // 3. Try persisted standalone Read-Only File Handle
-      if (!oneDriveReadOnlyHandle) {
-        oneDriveReadOnlyHandle = await loadPersistedFileHandle("readonly_html");
-      }
-      if (oneDriveReadOnlyHandle) {
-        let perm = "granted";
-        if (typeof oneDriveReadOnlyHandle.queryPermission === "function") {
-          perm = await oneDriveReadOnlyHandle.queryPermission({ mode: "readwrite" });
-          if (perm !== "granted" && requestPermIfNeeded && typeof oneDriveReadOnlyHandle.requestPermission === "function") {
-            perm = await oneDriveReadOnlyHandle.requestPermission({ mode: "readwrite" });
-          }
-        }
-        if (perm === "granted") {
-          const htmlDoc = await buildReadOnlyClubHTMLDoc();
-          const writable = await oneDriveReadOnlyHandle.createWritable();
-          await writable.write(htmlDoc);
-          await writable.close();
-          return true;
-        }
-      }
-    } catch (e) {}
+  async function trySilentWriteReadOnlyHTML() {
+    // Disabled: Club Read-Only view is now hosted live on GitHub Pages (https://rylandscc.github.io/RCC_Club_Stats/)
     return false;
   }
 
@@ -30347,7 +30314,6 @@ ${embeddedAppJs.replace(/<\/script>/gi, "<\\/script>")}
             renderHeaderNav();
           }
         });
-        trySilentWriteReadOnlyHTML();
       }
     } catch (e) {
       console.error("Failed to save state:", e);
@@ -31335,7 +31301,7 @@ ${embeddedAppJs.replace(/<\/script>/gi, "<\\/script>")}
           <span class="mode-badge-scorer" title="Scorer Edit Mode unlocked — select a team tab below to upload PDFs or log fixtures">
             Scorer Mode
           </span>
-          <button class="btn btn-onedrive-sync btn-sm ${state.hasUnsavedOneDriveChanges ? "unsaved-pulse" : ""}" onclick="RCCApp.saveToOneDriveFolder()" ${isPublishingToGitHub ? "disabled" : ""} title="Saves seed-data.js &amp; Rylands_CC_Live_Stats_ReadOnly.html to your local OneDrive folder AND publishes live to https://rylandscc.github.io/RCC_Club_Stats/">
+          <button class="btn btn-onedrive-sync btn-sm ${state.hasUnsavedOneDriveChanges ? "unsaved-pulse" : ""}" onclick="RCCApp.saveToOneDriveFolder()" ${isPublishingToGitHub ? "disabled" : ""} title="Saves seed-data.js to your local OneDrive folder AND publishes live to https://rylandscc.github.io/RCC_Club_Stats/">
             ${
               isPublishingToGitHub
                 ? "Saving &amp; Publishing..."
@@ -31649,16 +31615,25 @@ ${embeddedAppJs.replace(/<\/script>/gi, "<\\/script>")}
             .filter((p) => p.bat.ducks === maxDucks)
             .sort((a, b) => a.bat.runs - b.bat.runs || a.name.localeCompare(b.name))
         : [];
+    const maxVisibleDuckNames = 5;
     const duckLeaderTitle =
       duckLeaders.length === 0
         ? "—"
         : duckLeaders.length === 1
         ? `<a class="player-link" style="color:var(--rcc-black);" onclick="RCCApp.openPlayerProfile('${duckLeaders[0].playerId}')">${escapeHtml(duckLeaders[0].name)}</a>`
-        : duckLeaders.length === 2
-        ? `${escapeHtml(duckLeaders[0].name)} &amp; ${escapeHtml(duckLeaders[1].name)}`
-        : `${escapeHtml(duckLeaders[0].name)} <span style="font-size:0.78rem;color:var(--rcc-text-secondary);font-weight:600;" title="${escapeHtml(
-            duckLeaders.map((d) => d.name).join(", ")
-          )}">(+${duckLeaders.length - 1} tied)</span>`;
+        : `<span class="duck-leaders-list">${duckLeaders
+            .slice(0, maxVisibleDuckNames)
+            .map(
+              (d) =>
+                `<a class="player-link duck-leader-name" onclick="RCCApp.openPlayerProfile('${d.playerId}')">${escapeHtml(d.name)}</a>`
+            )
+            .join('<span class="duck-leader-sep">, </span>')}${
+            duckLeaders.length > maxVisibleDuckNames
+              ? ` <span class="duck-leader-more" title="${escapeHtml(
+                  duckLeaders.map((d) => d.name).join(", ")
+                )}">(+${duckLeaders.length - maxVisibleDuckNames} tied)</span>`
+              : ""
+          }</span>`;
 
     // Sort Top 10 Batters / Fielders based on selected dashboard metric
     const batterPool =
@@ -36099,7 +36074,7 @@ ${embeddedAppJs.replace(/<\/script>/gi, "<\\/script>")}
         const fileContent = buildSeedDataFileContent();
         const htmlDoc = await buildReadOnlyClubHTMLDoc();
 
-        // Step 2: Save directly into the local OneDrive folder (seed-data.js, Rylands_CC_Live_Stats_ReadOnly.html, and sample-pdfs/)
+        // Step 2: Save directly into the local OneDrive folder (seed-data.js and sample-pdfs/ only — local Read-Only HTML output disabled)
         let localSavedOk = false;
         if (oneDriveDirHandle) {
           try {
@@ -36107,13 +36082,6 @@ ${embeddedAppJs.replace(/<\/script>/gi, "<\\/script>")}
             const seedWritable = await seedHandle.createWritable();
             await seedWritable.write(fileContent);
             await seedWritable.close();
-
-            const roHandle = await oneDriveDirHandle.getFileHandle("Rylands_CC_Live_Stats_ReadOnly.html", {
-              create: true
-            });
-            const roWritable = await roHandle.createWritable();
-            await roWritable.write(htmlDoc);
-            await roWritable.close();
 
             await flushPendingPdfsToDirectoryHandle(oneDriveDirHandle);
             localSavedOk = true;
@@ -36181,27 +36149,7 @@ ${embeddedAppJs.replace(/<\/script>/gi, "<\\/script>")}
     },
 
     async exportReadOnlyClubHTML() {
-      try {
-        // If OneDrive directory handle is already linked, update Rylands_CC_Live_Stats_ReadOnly.html directly in the folder too!
-        const wroteDirectly = await trySilentWriteReadOnlyHTML(true);
-        if (wroteDirectly) {
-          showToast("Saved Rylands_CC_Live_Stats_ReadOnly.html directly into your OneDrive folder!");
-          return;
-        }
-
-        const htmlDoc = await buildReadOnlyClubHTMLDoc();
-        const blob = new Blob([htmlDoc], { type: "text/html;charset=utf-8;" });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement("a");
-        a.href = url;
-        a.download = `Rylands_CC_Live_Stats_ReadOnly.html`;
-        a.click();
-        URL.revokeObjectURL(url);
-        showToast("Exported Rylands_CC_Live_Stats_ReadOnly.html — ready to share on WhatsApp!");
-      } catch (err) {
-        console.error("Failed to export Read-Only HTML:", err);
-        alert("Failed to generate Read-Only HTML file.");
-      }
+      showToast("Local Read-Only HTML export is disabled — the live site is hosted at rylandscc.github.io/RCC_Club_Stats!");
     },
 
     // ==================== BACKUP, EXPORT & RESET ====================
